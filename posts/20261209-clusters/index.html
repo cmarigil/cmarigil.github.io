@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Carlos Marigil Alba">
+<meta name="dcterms.date" content="2026-12-11">
+<meta name="description" content="An interactive typology of the urban fabric of metropolitan Madrid, built from density, income, motorisation and activity, with the accessibility and modal split of every zone.">
+
+<title>A metropolitan urban fabric typology of Madrid – the banlieue gap</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-b411b98909faf7ecb5652a39cb39704d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">the banlieue gap</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://twitter.com/c_maralb"> <i class="bi bi-twitter" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://es.linkedin.com/in/carlos-marigil-alba-urbanism"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/cmarigil"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">A metropolitan urban fabric typology of Madrid</h1>
+<p class="subtitle lead">A territorial typology of the 1,259 transport zones of the Madrid region</p>
+</div>
+
+<div>
+  <div class="description">
+    An interactive typology of the urban fabric of metropolitan Madrid, built from density, income, motorisation and activity, with the accessibility and modal split of every zone.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Carlos Marigil Alba </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 11, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="ejemplo.jpg" class="img-fluid figure-img" alt="Three aerial views of residential neighbourhoods above a historical topographic map of Leganés and Villaverde, with Zarzaquemada and San Cristóbal outlined."></p>
+<figcaption><em>La geografía modal de cada barrio dura décadas. La movilidad es una demanda derivada de las condiciones de acceso planeadas desde el inicio.</em> Source: PNOA aerial orthophotography and historical edition of the National Topographic Map, © Instituto Geográfico Nacional.</figcaption>
+</figure>
+</div>
+<p><em>Una de las líneas principales de mi agenda de investigación es que la manera en que nos movemos viene, en realidad, de serie según dónde vivamos. No existe la elección modal como tal: es una elección vinculada a la residencia. Por tanto, analizando las condiciones de mercado de cada modo en cada zona (la accesibilidad modal, calculada con el nivel de servicio de cada modo), se puede saber con un alto grado de certidumbre cómo es la movilidad. La demanda de movilidad es una derivada de la accesibilidad.</em></p>
+<p><em>Estas condiciones tienen dos patas: las características del lugar (su densidad, cuánta actividad tiene, la renta, etc.) y la localización. Un PAU no se mueve igual en Madrid que en Toledo. Un pueblo no se mueve igual si tiene estación de Cercanías que si no la tiene. Parece obvio. Las condiciones del nivel de servicio de cada modo (congestión, disponibilidad, fiabilidad, etc.) determinan el grado de inclinación a tomar ese modo, y no al contrario; o, lo que es lo mismo, las ventajas relativas de uno frente a otro son las que mueven la aguja. Y esas condiciones, según el tipo de lugar, moderan la elección. No todo Madrid es igual, y tampoco se mueve igual: con la misma accesibilidad, un barrio del Ensanche, un polígono de vivienda de los setenta y una urbanización del oeste se mueven de forma distinta. Este mapa es la clasificación del territorio que hay detrás de esa idea, la que uso en mi investigación para separar el qué (la forma urbana) del dónde (la accesibilidad).</em></p>
+<p><em>Esto tiene una traslación directa en los modelos y en cómo planificamos el territorio. Cuando se evalúan infraestructuras, tendemos a modelizar toda la ciudad como un continuo, y la realidad es que la elasticidad de la demanda y la manera de decidir cambian según dónde se vive. Por eso muchos modelos tienen un sesgo importante y no son capaces de ver demandas que podrían aparecer y justificar una infraestructura. Y ese es el problema de planificar según la demanda, en lugar de construir la demanda a través del planeamiento.</em></p>
+<p>Metropolitan areas are territorially heterogeneous. A dense central neighbourhood, a popular inner suburb and a low-density residential development may show similar levels of accessibility, but their residents differ in car ownership, income and daily activity, and they respond differently to the opportunities around them. To capture that context, the transport zones of the Madrid region were classified into territorial types from four variables that describe the place of residence: <strong>residential density</strong>, <strong>mean income per person</strong>, <strong>motorisation</strong> and the <strong>activity index</strong>, the share of trips arriving at a zone for a purpose other than returning home.</p>
+<p>Clustering is a family of methods that groups observations by similarity without defining the groups in advance: each zone is described by its values on a set of variables, and the algorithm looks for the partition in which zones within a group are as alike as possible and groups are as different as possible from each other. k-means, the method used here, does this by iteratively assigning each zone to the nearest of <em>k</em> centres and moving each centre to the mean of its zones. Its usefulness for transport is that it turns more than a thousand zones, each with its own combination of density, income, car ownership and activity, into a handful of recognisable types of place. Each variable captures a different dimension of the residential context: density measures how many people share the same urban footprint, and therefore how many destinations are within walking distance; income and motorisation describe the resources households have to travel and how dependent they are on the car; and the activity index distinguishes purely residential zones from those that also attract work, study or shopping trips.</p>
+<p>Zones that a residential morphology cannot describe were kept out of the analysis: major attractors, non-residential activity (industrial and business estates, campuses, hospitals) and zones with insufficient data. The remaining 824 residential zones were grouped with k-means into six types, from the nineteenth-century <em>Ensanche</em> to the recent developments and fringe towns. Accessibility and modal split were deliberately left out of the classification, so that the types describe the context in which accessibility operates, not accessibility itself.</p>
+<p>The map lets you explore the four variables over the urban footprint, switch on the typology type by type, change the background between the current orthophoto and historical editions of the National Topographic Map, and click on any zone to see its fabric, its metropolitan accessibility and the modal split of the trips its residents make.</p>
+<div class="column-screen">
+<iframe src="mapa-tipologias.html" title="The metropolitan fabric of Madrid" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
+</div>
+<p>Modal geographies change on a long time scale, which is why the historical maps are included. An area built for the car will hardly be travelled by other means for decades, and the opposite is also true.</p>
+<p>The six types follow a clear gradient. At one end, the <em>first central expansion and mixed affluent city</em> (median of about 31,000 inhabitants per km² of footprint and €21,500 per person) and the <em>popular low-income dense areas</em> (the densest, at about 37,500 inhabitants per km², and the poorest, at about €10,800) share almost the same modal split: barely a quarter of trips by car, about a third by public transport and the rest on foot or by bike. Their incomes are opposite, but their density and their public transport accessibility, well above the regional mean, are not. The <em>urban mixed mid-density outskirts</em> sit in between, with about a third of trips by car. At the other end, the <em>attractive suburban low-density areas</em>, the <em>recent urban developments and balanced urban fringe</em> and the <em>high-income sprawl suburbs</em> fall to densities of around 6,000 inhabitants per km², motorisation rises above 500 vehicles per 1,000 inhabitants and the car accounts for between half and three fifths of all trips. In the high-income sprawl suburbs, active modes drop below a fifth.</p>
+<p>The typology also shows where the volume is. Shares alone suggest that the problem lies in the high-income sprawl suburbs, where the car takes 60 % of trips. In absolute terms, however, the largest block of car trips in the region is produced by the metropolitan ring, about 3.3 million a day: more than the central <em>Almendra</em> and the rest of the Madrid municipality combined. Most of them come from the recent urban developments and balanced urban fringe, a type that is neither rich nor especially low-density, but is home to many people and has poor public transport accessibility. Public transport trips, by contrast, are concentrated in the Madrid municipality, mainly in the mid-density outskirts and the popular dense areas. Shares show which type of place depends most on the car; volumes show where a change in that dependence would matter most.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="fig-clus-modal.svg" class="img-fluid figure-img" alt="Stacked bars of modal split by territorial type and stacked columns of car and public transport trips by ring and type."></p>
+<figcaption>Left: modal split of the trips produced by each type. Right: daily trips (thousands) by car and by public transport produced in each ring, broken down by type with the colours of the map; grey and black segments correspond to zones kept out of the analysis. Source: EDM2018.</figcaption>
+</figure>
+</div>
+<p><em>¿Tiene la política de transporte que estar dirigida a todos por igual? ¿Tiene el Estado que garantizar el tráfico o la movilidad según las condiciones más adecuadas en cada lugar? ¿Tiene el Estado que garantizar que se pueda elegir con libertad el modo? ¿Se puede elegir con libertad cuando las condiciones de cada modo inclinan el tablero? ¿Estamos dispuestos a asumir los costes colectivos de todo esto?</em></p>
+<p>Shares say how a place moves; kilometres say how much it weighs. The recent urban developments and balanced urban fringe (T4) are home to about 1.6 million people, 26 % of the population of the six types, but they produce 34 % of all passenger-kilometres and 40 % of car kilometres: about 20 million car kilometres a day. Their residents drive about 12.5 km per person per day, more than in the high-income sprawl suburbs (10.6) and more than twice as much as in the mid-density outskirts and the popular dense areas (5.7 and 5.3), which house a similar number of people. A quarter of the population generates two out of every five kilometres driven.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="BURDEN.jpg" class="img-fluid figure-img" alt="Stacked horizontal bars of daily passenger-kilometres by car, public transport and active modes for each territorial type; T4 reaches 28.7 million, 20.1 of them by car."></p>
+<figcaption>Daily passenger-kilometres of the internal trips produced by each type, by mode (millions). Source: EDM2018, trip distance as reported in the survey.</figcaption>
+</figure>
+</div>
+<p>Esto es: el 26% de la poblacion reside en lugares donde se genera el 40% del tráfico. Ahi está la prioridad para construir alternativas.</p>
+<section id="source" class="level2">
+<h2 class="anchored" data-anchor-id="source">Source</h2>
+<p>The typology, the accessibility indicator and the modal split model behind this map are presented in:</p>
+<p>Marigil Alba, C. and Romanillos Arroyo, G. (2026). <em>Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid</em>. Preprint, arXiv:2612.05408. <a href="https://arxiv.org/abs/2612.05408" class="uri">https://arxiv.org/abs/2612.05408</a></p>
+</section>
+<section id="methodological-note" class="level2">
+<h2 class="anchored" data-anchor-id="methodological-note">Methodological note</h2>
+<ul>
+<li><strong>Zones.</strong> 1,259 transport analysis zones of the 2018 Household Mobility Survey (EDM2018) of the Madrid region. 824 residential zones are classified; 250 zones of non-residential activity, 131 zones with insufficient data and 54 major attractors (the 5 % of zones that attract the most trips) are kept out of the analysis.</li>
+<li><strong>Variables.</strong> Residential density is population per km² of urban footprint, from the municipal register distributed by dasymetric interpolation. Income is the mean income per person of the INE Household Income Distribution Atlas, weighted by population. Motorisation (vehicles per 1,000 inhabitants) and the activity index come from the EDM2018. The map shows the variables in quintiles over the residential zones.</li>
+<li><strong>Typology.</strong> k-means with six groups on the four standardised variables, capped at their upper tail. The number of groups was guided by the silhouette width and the partition is stable across 20 seeds with 1,000 random starts each.</li>
+<li><strong>Accessibility.</strong> Spatial availability, a competitive measure that allocates the opportunities of each destination among competing origins (Soukhov et al., 2023, <em>PLOS ONE</em>), per capita and relative to the regional mean, by car and by public transport. The modal accessibility gap compares both modes, from −1 (public transport advantage) to +1 (car advantage).</li>
+<li><strong>Modal split.</strong> Share of car, public transport and active modes in the trips produced by each zone in the EDM2018. Shares based on fewer than 20 surveyed trips are flagged.</li>
+<li><strong>Backgrounds.</strong> Orthophoto: PNOA cedido por © Instituto Geográfico Nacional. Historical maps: first editions of the MTN50 and MTN25 and field drafts (minutas) of the MTN50, © Instituto Geográfico Nacional.</li>
+</ul>
+</section>
+<section id="how-to-cite" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-cite">How to cite</h2>
+<p>If you use the typology, the map or the methods, please cite the paper:</p>
+<p>Marigil Alba, C. and Romanillos Arroyo, G. (2026). Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid. <em>arXiv preprint</em> arXiv:2612.05408. https://arxiv.org/abs/2612.05408</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<style>
+
+  .share-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+
+               margin: 2.5rem 0 1rem; padding-top: 1rem; border-top: 1px solid #e3e3e3; font-size: .9rem; }
+
+  .share-bar span { color: #6b6b6b; margin-right: .25rem; }
+
+  .share-bar a, .share-bar button {
+
+    display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .7rem;
+
+    border: 1px solid #d6d6d6; border-radius: 4px; background: #fff; color: #1f1f1f;
+
+    text-decoration: none; font: inherit; cursor: pointer; }
+
+  .share-bar a:hover, .share-bar button:hover { background: #f2f2f2; }
+
+</style>
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const main = document.querySelector("main#quarto-document-content");
+
+  if (!main) return;
+
+  const url = encodeURIComponent(window.location.href.split("#")[0]);
+
+  const title = encodeURIComponent(document.title);
+
+  const bar = document.createElement("div");
+
+  bar.className = "share-bar";
+
+  bar.innerHTML = `
+
+    <span>Share</span>
+
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+
+    <a href="https://twitter.com/intent/tweet?url=${url}&text=${title}" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i> X</a>
+
+    <a href="https://bsky.app/intent/compose?text=${title}%20${url}" target="_blank" rel="noopener"><i class="bi bi-cloud"></i> Bluesky</a>
+
+    <a href="https://wa.me/?text=${title}%20${url}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+
+    <a href="mailto:?subject=${title}&body=${url}"><i class="bi bi-envelope"></i> Email</a>
+
+    <button type="button" id="copy-link"><i class="bi bi-link-45deg"></i> Copy link</button>`;
+
+  main.appendChild(bar);
+
+  const btn = document.getElementById("copy-link");
+
+  btn.addEventListener("click", () => {
+
+    navigator.clipboard.writeText(window.location.href.split("#")[0]).then(() => {
+
+      btn.innerHTML = '<i class="bi bi-check2"></i> Copied';
+
+    });
+
+  });
+
+});
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cmarigil\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+function alignNavbar() {
+  var nav = document.querySelector('.navbar .navbar-container');
+  var ref = document.querySelector('.quarto-about-trestles') || document.querySelector('main.content');
+  if (!nav || !ref) return;
+  nav.style.paddingLeft = '';
+  nav.style.paddingRight = '';
+  if (window.innerWidth < 992) return;
+  var r  = ref.getBoundingClientRect();
+  var cw = document.documentElement.clientWidth;
+  nav.style.paddingLeft  = r.left + 'px';
+  nav.style.paddingRight = Math.max(16, cw - r.right - 8) + 'px';
+  var brand = nav.querySelector('.navbar-brand');
+  if (brand) {
+    var dl = brand.getBoundingClientRect().left - r.left;
+    nav.style.paddingLeft = (r.left - dl) + 'px';
+  }
+}
+window.addEventListener('load', alignNavbar);
+window.addEventListener('resize', alignNavbar);
+</script>
+
+
+
+
+</body></html>

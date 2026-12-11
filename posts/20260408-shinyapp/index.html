@@ -188,6 +188,78 @@ MITMA — Mobility Study using Telecommunications Operators Records (October 202
 </section>
 
 </main> <!-- /main -->
+<style>
+
+  .share-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+
+               margin: 2.5rem 0 1rem; padding-top: 1rem; border-top: 1px solid #e3e3e3; font-size: .9rem; }
+
+  .share-bar span { color: #6b6b6b; margin-right: .25rem; }
+
+  .share-bar a, .share-bar button {
+
+    display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .7rem;
+
+    border: 1px solid #d6d6d6; border-radius: 4px; background: #fff; color: #1f1f1f;
+
+    text-decoration: none; font: inherit; cursor: pointer; }
+
+  .share-bar a:hover, .share-bar button:hover { background: #f2f2f2; }
+
+</style>
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const main = document.querySelector("main#quarto-document-content");
+
+  if (!main) return;
+
+  const url = encodeURIComponent(window.location.href.split("#")[0]);
+
+  const title = encodeURIComponent(document.title);
+
+  const bar = document.createElement("div");
+
+  bar.className = "share-bar";
+
+  bar.innerHTML = `
+
+    <span>Share</span>
+
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+
+    <a href="https://twitter.com/intent/tweet?url=${url}&text=${title}" target="_blank" rel="noopener"><i class="bi bi-twitter-x"></i> X</a>
+
+    <a href="https://bsky.app/intent/compose?text=${title}%20${url}" target="_blank" rel="noopener"><i class="bi bi-cloud"></i> Bluesky</a>
+
+    <a href="https://wa.me/?text=${title}%20${url}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+
+    <a href="mailto:?subject=${title}&body=${url}"><i class="bi bi-envelope"></i> Email</a>
+
+    <button type="button" id="copy-link"><i class="bi bi-link-45deg"></i> Copy link</button>`;
+
+  main.appendChild(bar);
+
+  const btn = document.getElementById("copy-link");
+
+  btn.addEventListener("click", () => {
+
+    navigator.clipboard.writeText(window.location.href.split("#")[0]).then(() => {
+
+      btn.innerHTML = '<i class="bi bi-check2"></i> Copied';
+
+    });
+
+  });
+
+});
+
+</script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

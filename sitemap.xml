@@ -1,39 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cmarigil.github.io/posts/20261204-conceptual-map/index.html</loc>
-    <lastmod>2026-12-05T12:58:59.680Z</lastmod>
+    <loc>https://cmarigil.github.io/posts/20261209-clusters/index.html</loc>
+    <lastmod>2026-12-11T11:38:17.906Z</lastmod>
   </url>
   <url>
-    <loc>https://cmarigil.github.io/posts/20261004-housing/index.html</loc>
-    <lastmod>2026-12-05T12:43:32.468Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cmarigil.github.io/posts/20260820-donuts/index.html</loc>
-    <lastmod>2026-12-05T10:41:16.487Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cmarigil.github.io/posts/20260329-cartogram/index.html</loc>
-    <lastmod>2026-04-11T16:16:11.749Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cmarigil.github.io/about.html</loc>
-    <lastmod>2026-12-05T10:41:45.456Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cmarigil.github.io/index.html</loc>
-    <lastmod>2026-11-10T04:47:07.743Z</lastmod>
-  </url>
-  <url>
-    <loc>https://cmarigil.github.io/posts/20260408-shinyapp/index.html</loc>
-    <lastmod>2026-04-11T15:56:59.257Z</lastmod>
+    <loc>https://cmarigil.github.io/posts/20261101-newman/index.html</loc>
+    <lastmod>2026-12-05T13:47:10.842Z</lastmod>
   </url>
   <url>
     <loc>https://cmarigil.github.io/posts/20260915-burden/index.html</loc>
     <lastmod>2026-11-11T04:01:38.861Z</lastmod>
   </url>
   <url>
-    <loc>https://cmarigil.github.io/posts/20261101-newman/index.html</loc>
-    <lastmod>2026-12-05T13:47:10.842Z</lastmod>
+    <loc>https://cmarigil.github.io/posts/20260408-shinyapp/index.html</loc>
+    <lastmod>2026-04-11T15:56:59.257Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cmarigil.github.io/index.html</loc>
+    <lastmod>2026-11-10T04:47:07.743Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cmarigil.github.io/about.html</loc>
+    <lastmod>2026-12-05T10:41:45.456Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cmarigil.github.io/posts/20260329-cartogram/index.html</loc>
+    <lastmod>2026-04-11T16:16:11.749Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cmarigil.github.io/posts/20260820-donuts/index.html</loc>
+    <lastmod>2026-12-05T10:41:16.487Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cmarigil.github.io/posts/20261004-housing/index.html</loc>
+    <lastmod>2026-12-05T12:43:32.468Z</lastmod>
+  </url>
+  <url>
+    <loc>https://cmarigil.github.io/posts/20261204-conceptual-map/index.html</loc>
+    <lastmod>2026-12-05T12:58:59.680Z</lastmod>
   </url>
 </urlset>
